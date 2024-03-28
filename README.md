@@ -29,11 +29,11 @@ rdm.json:
 	{
 	"setup" : {
 		"dbType" : "d3",
-                "dbBinary" : "/usr/bin/d3",
-                "dbUser" : "RDMWEB",
+		"dbBinary" : "/usr/bin/d3",
+		"dbUser" : "RDMWEB",
 		"dbAccount" : "RDM",
-                "dbPassword" : "INFINITY",
-                "dbVM" : "pick0"
+		"dbPassword" : "INFINITY",
+		"dbVM" : "pick0"
 		}
 	}
 
