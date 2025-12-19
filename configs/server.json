@@ -16,5 +16,18 @@
 		"enable": true,
 		"console": true,
 		"path": "./rdm.log"
+	},
+	"auth": {
+		"enable": false,
+		"users": {
+			"admin": "pass"
+		},
+		"challenge": true,
+		"realm": false
+	},
+	"ssl": {
+		"enable": true,
+		"cert": "server.crt",
+		"key": "server.key"
 	}
 }
